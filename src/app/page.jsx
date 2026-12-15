@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import {
   DEVELOPER_PROFILE,
   PORTFOLIO_PROJECTS,
@@ -27,12 +28,12 @@ export default function PortfolioHomePage() {
           </div>
 
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-            <a href="#projects" className="btn btn-primary">
+            <Link href="#projects" className="btn btn-primary">
               View My Projects
-            </a>
-            <a href="#contact" className="btn btn-secondary">
+            </Link>
+            <Link href="#contact" className="btn btn-secondary">
               Contact Me
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -52,7 +53,7 @@ export default function PortfolioHomePage() {
             📍 {DEVELOPER_PROFILE.location}
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-            <a
+            <Link
               href={DEVELOPER_PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -60,18 +61,16 @@ export default function PortfolioHomePage() {
               style={{ width: '100%' }}
             >
               My GitHub Profile ↗
-            </a>
-            {DEVELOPER_PROFILE.vercelUrl && (
-              <a
-                href={DEVELOPER_PROFILE.vercelUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-secondary"
-                style={{ width: '100%' }}
-              >
-                ▲ My Vercel Profile ↗
-              </a>
-            )}
+            </Link>
+            <Link
+              href={DEVELOPER_PROFILE.vercelUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary"
+              style={{ width: '100%' }}
+            >
+              ▲ My Vercel Profile ↗
+            </Link>
           </div>
         </aside>
       </section>
@@ -142,18 +141,22 @@ export default function PortfolioHomePage() {
               </div>
 
               <div style={{ paddingTop: '0.75rem', borderTop: '1px solid var(--border-color)', display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
-                {project.liveUrl ? (
-                  <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-                    Live Demo ↗<span className="visually-hidden"> of {project.title}</span>
-                  </a>
-                ) : (
-                  <span className="btn btn-secondary" aria-disabled="true" style={{ opacity: 0.6, cursor: 'not-allowed' }}>
-                    Live demo coming soon
-                  </span>
-                )}
-                <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
+                <Link
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary"
+                >
+                  Live Demo ↗<span className="visually-hidden"> of {project.title}</span>
+                </Link>
+                <Link
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                >
                   Source Code<span className="visually-hidden"> of {project.title}</span>
-                </a>
+                </Link>
               </div>
             </article>
           ))}

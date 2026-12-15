@@ -7,8 +7,8 @@ export const DEVELOPER_PROFILE = {
   location: 'Open to Remote & On-Site Roles',
   email: 'hello@yourportfolio.dev',
   githubUrl: 'https://github.com/Rob140',
-  // ✏️ Your Vercel profile: https://vercel.com/<your-vercel-username>
-  vercelUrl: '',
+  // ✏️ Your Vercel profile URL:
+  vercelUrl: 'https://vercel.com/haileab27',
   headline:
     'I build fast, accessible, responsive web apps with HTML, CSS, JavaScript, React, and Next.js.',
   bio: 'Self-taught frontend developer. I learn by shipping real projects: a live crypto dashboard with WebSockets and a full e-commerce storefront, both built with Next.js and deployed on Vercel.',
@@ -45,7 +45,7 @@ export const PORTFOLIO_PROJECTS = [
     category: 'Real-Time Dashboard',
     year: '2026',
     accent: '#7c3aed',
-    liveUrl: '',
+    liveUrl: 'https://cryptodashboard-sandy.vercel.app',
     repoUrl: 'https://github.com/Rob140/cryptodashboard',
     stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'WebSockets', 'REST API', 'use cache'],
     highlights: [
@@ -61,7 +61,7 @@ export const PORTFOLIO_PROJECTS = [
     category: 'E-Commerce',
     year: '2026',
     accent: '#2563eb',
-    liveUrl: '',
+    liveUrl: 'https://nextshop-umber.vercel.app',
     repoUrl: 'https://github.com/Rob140/nextshop',
     stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'DummyJSON API', 'useReducer', 'useContext'],
     highlights: [
