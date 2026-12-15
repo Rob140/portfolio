@@ -21,15 +21,36 @@ export const DEVELOPER_PROFILE = {
   skills: [
     {
       group: 'Core Web',
-      items: ['Semantic HTML5', 'Modern CSS (Grid, Flexbox)', 'JavaScript (ES2023+)', 'Responsive Design', 'Accessibility basics'],
+      items: [
+        'Semantic HTML5',
+        'Modern CSS (Grid, Flexbox)',
+        'JavaScript (ES2023+, Async/Await, Array Methods)',
+        'Responsive Mobile-First Design',
+      ],
     },
     {
       group: 'React & Next.js',
-      items: ['React Hooks (useState, useReducer, useContext)', 'Next.js App Router', 'Dynamic & Catch-All Routes', 'Server Components & Server Actions', 'Caching & Revalidation'],
+      items: [
+        'React Hooks (useState, useEffect, useReducer, useContext)',
+        'Next.js App Router, Shared Layouts & Route Groups',
+        'Dynamic ([id]) & Optional Catch-All ([[...slug]]) Routes',
+        'URL-Based Search, Filter, Sort & Pagination (searchParams)',
+        'Server Components, Client Components & Server Actions',
+        'Caching (use cache) & On-Demand Revalidation',
+        'Loading Skeletons, Suspense & Custom 404 / Error Pages',
+        'Image, Font & Dynamic SEO Metadata Optimization',
+      ],
     },
     {
       group: 'Tools & APIs',
-      items: ['Tailwind CSS', 'Git & GitHub', 'REST APIs & fetch', 'WebSockets', 'Vercel Deployment'],
+      items: [
+        'Tailwind CSS',
+        'REST APIs, Parallel Fetch (Promise.all) & API Routes',
+        'Real-Time WebSockets (Live Price Streams)',
+        'Client State Persistence (localStorage)',
+        'Git & GitHub Workflows',
+        'Vercel Deployment',
+      ],
     },
   ],
 };
