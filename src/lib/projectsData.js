@@ -2,13 +2,13 @@
 // No external APIs are used, so the site can never break because an API is down.
 
 export const DEVELOPER_PROFILE = {
-  name: 'Your Name',
+  name: 'Haileab Habte',
   role: 'Junior Frontend & Next.js Developer',
   location: 'Open to Remote & On-Site Roles',
-  email: 'hello@yourportfolio.dev',
+  email: 'fiseha.haileab@gmail.com',
   githubUrl: 'https://github.com/Rob140',
   // ✏️ Your Vercel profile URL:
-  vercelUrl: 'https://vercel.com/haileab27',
+  vercelUrl: 'https://haileab-portfolio.vercel.app/',
   headline:
     'I build fast, accessible, responsive web apps with HTML, CSS, JavaScript, React, and Next.js.',
   bio: 'Self-taught frontend developer. I learn by shipping real projects: a live crypto dashboard with WebSockets and a full e-commerce storefront, both built with Next.js and deployed on Vercel.',
