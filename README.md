@@ -1,26 +1,24 @@
-# Junior Frontend Developer Portfolio (Next.js + JavaScript + CSS)
+# Haileab Habte — Frontend Developer Portfolio
 
-Showcase portfolio built for hiring managers with **HTML5**, **Modern CSS**, **JavaScript**, **React.js**, **Next.js App Router**, **Git**, and **Live GitHub REST API** integration.
+Personal portfolio built with **React 19**, **Next.js App Router**, and **Modern CSS** (with system-synced light/dark mode) showcasing my deployed frontend applications.
 
-## Pages & Features
+## Featured Projects
 
-- **Home (`/`)**: Developer bio, stack matrix (`HTML`, `CSS`, `JavaScript`, `React.js`, `Next.js`, `Git`, `GitHub API`), featured projects grid (including **DummyJSON Market**, **Veloce E-Commerce**, and **NexusPulse Crypto Terminal**), live GitHub summary card, and Server Action contact form.
-- **Project Case Studies (`/projects/[slug]`)**: Dynamic statically-generated (`generateStaticParams`) deep dives explaining architecture, engineering choices, and highlights.
-- **Live GitHub API Explorer (`/github`)**: Server-rendered GitHub explorer supporting `?username=`, `?q=`, `?language=`, and `?sort=`, plus recent Git commit/PR activity.
-- **API Route (`GET /api/github`)**: Proxy endpoint fetching profile, repos, and events from `https://api.github.com`.
+- **CryptoPulse** ([Live App](https://cryptodashboard-app.vercel.app/) · [GitHub](https://github.com/Rob140/cryptodashboard)) — Real-time cryptocurrency market tracker with Binance WebSocket price updates, 24h market breadth and dominance stats, interactive multi-timeframe SVG charts, and a portfolio tracker.
+- **Haileab Shop** ([Live App](https://haileab-shop.vercel.app/) · [GitHub](https://github.com/Rob140/nextshop)) — Multi-department e-commerce storefront with optional catch-all routing, URL-driven search/filter/sort/pagination, server caching, and a persistent shopping cart (`useReducer` + `useContext`).
 
-## Customize With Your Info
+## Tech Stack
 
-1. Edit `DEVELOPER_PROFILE` in `src/lib/projectsData.js` (name, email, bio, project links).
-2. Create `.env.local` from `.env.example` and set `GITHUB_USERNAME=your-github-username`.
+- HTML5, CSS3 (Grid, Flexbox, `light-dark()` color tokens, container & scroll features)
+- JavaScript (ES2023+)
+- React 19 & Next.js App Router
+- Vercel Deployment
 
-## Run Locally
+## Local Development
 
-```powershell
-cd c:\Users\fiseh\Documents\dashboard\portfolio
+```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-# Portfolio
+Open `http://localhost:3000` in your browser.

@@ -1,9 +1,10 @@
 'use client';
 
 import React, { useRef, useState } from 'react';
+import Link from 'next/link';
 import { submitContactAction } from '@/app/actions';
 
-export function ContactForm() {
+export function ContactForm({ email = 'fiseha.haileab@gmail.com' }) {
   const formRef = useRef(null);
   const [status, setStatus] = useState({ type: '', text: '' });
   const [sending, setSending] = useState(false);
@@ -30,7 +31,7 @@ export function ContactForm() {
       form.reset();
       setStatus({
         type: 'ok',
-        text: 'Message received and saved on the Next.js server (data/contact-messages.json).',
+        text: `Thanks for reaching out! Your message went through. For a direct reply, you can also email ${email}.`,
       });
     } finally {
       setSending(false);
@@ -38,7 +39,13 @@ export function ContactForm() {
   };
 
   return (
-    <form ref={formRef} onSubmit={handleSubmit} className="card-panel form-stack" noValidate>
+    <form
+      ref={formRef}
+      onSubmit={handleSubmit}
+      aria-labelledby="contact-heading"
+      className="card-panel form-stack"
+      noValidate
+    >
       {status.type === 'error' && (
         <div className="alert-err" role="alert">
           {status.text}
@@ -49,6 +56,17 @@ export function ContactForm() {
           {status.text}
         </div>
       )}
+
+      <div className="visually-hidden" aria-hidden="true">
+        <label htmlFor="c-website">Website</label>
+        <input
+          id="c-website"
+          name="website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+        />
+      </div>
 
       <div className="form-row-2">
         <div className="field">
@@ -67,7 +85,7 @@ export function ContactForm() {
 
         <div className="field">
           <label htmlFor="c-email">Email address *</label>
-          <span id="c-email-hint" className="field-hint">Format: hiring@company.com</span>
+          <span id="c-email-hint" className="field-hint">Example: hiring@company.com</span>
           <input
             id="c-email"
             name="email"
@@ -96,16 +114,19 @@ export function ContactForm() {
           name="message"
           required
           minLength={10}
-          placeholder="Tell me about the role or project..."
+          placeholder="Tell me about the role or team..."
           aria-invalid="false"
         />
         <span className="error-msg">Please write at least 10 characters.</span>
       </div>
 
-      <div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.75rem' }}>
         <button type="submit" className="btn btn-primary" disabled={sending}>
           {sending ? 'Sending...' : 'Send Message'}
         </button>
+        <Link href={`mailto:${email}`} className="btn btn-secondary">
+          Email Directly
+        </Link>
       </div>
     </form>
   );

@@ -3,7 +3,7 @@ import { DEVELOPER_PROFILE } from '@/lib/projectsData';
 import './globals.css';
 
 export const metadata = {
-  title: `${DEVELOPER_PROFILE.name} — Junior Frontend Developer Portfolio`,
+  title: `${DEVELOPER_PROFILE.name} | Frontend Developer`,
   description: DEVELOPER_PROFILE.headline,
 };
 
@@ -22,9 +22,9 @@ export default function RootLayout({ children }) {
         <footer className="site-footer">
           <div className="footer-inner">
             <span>
-              Built with HTML, CSS, JavaScript, React &amp; Next.js App Router
+              © 2026 {DEVELOPER_PROFILE.name} · Built with React &amp; Next.js
             </span>
-            <span>Ready for frontend engineering opportunities</span>
+            <span>{DEVELOPER_PROFILE.email}</span>
           </div>
         </footer>
       </body>

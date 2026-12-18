@@ -469,8 +469,15 @@ button {
 }
 
 .value-icon {
-  font-size: 1.6rem;
-  margin-block-end: 0.5rem;
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--color-brand);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  margin-block-end: 0.65rem;
 }
 
 /* Learning Journey timeline */

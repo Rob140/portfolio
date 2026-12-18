@@ -10,7 +10,6 @@ import { ContactForm } from '@/components/ContactForm';
 export default function PortfolioHomePage() {
   return (
     <>
-      {/* 1. Hero */}
       <section className="hero-section" aria-labelledby="hero-name">
         <div>
           <span className="eyebrow">{DEVELOPER_PROFILE.role}</span>
@@ -29,17 +28,17 @@ export default function PortfolioHomePage() {
 
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
             <Link href="#projects" className="btn btn-primary">
-              View My Projects
+              View Projects
             </Link>
             <Link href="#contact" className="btn btn-secondary">
-              Contact Me
+              Get in Touch
             </Link>
           </div>
         </div>
 
         <aside className="card-panel" aria-labelledby="facts-heading">
           <h2 id="facts-heading" style={{ margin: '0 0 1rem', fontSize: '1.05rem' }}>
-            Quick Facts
+            At a Glance
           </h2>
           <div className="stats-strip" style={{ marginBottom: '0.75rem' }}>
             {DEVELOPER_PROFILE.quickFacts.map((fact) => (
@@ -50,7 +49,7 @@ export default function PortfolioHomePage() {
             ))}
           </div>
           <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', margin: '0 0 0.75rem' }}>
-            📍 {DEVELOPER_PROFILE.location}
+            {DEVELOPER_PROFILE.location}
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
             <Link
@@ -60,7 +59,7 @@ export default function PortfolioHomePage() {
               className="btn btn-secondary"
               style={{ width: '100%' }}
             >
-              My GitHub Profile ↗
+              GitHub Profile ↗
             </Link>
             <Link
               href={DEVELOPER_PROFILE.vercelUrl}
@@ -69,18 +68,17 @@ export default function PortfolioHomePage() {
               className="btn btn-secondary"
               style={{ width: '100%' }}
             >
-              ▲ My Vercel Profile ↗
+              Vercel Profile ↗
             </Link>
           </div>
         </aside>
       </section>
 
-      {/* 2. Skills */}
       <section aria-labelledby="skills-heading">
         <div className="section-head">
           <div>
-            <h2 id="skills-heading" className="section-title">Technical Stack</h2>
-            <p className="section-sub">The tools I use to build my projects every day.</p>
+            <h2 id="skills-heading" className="section-title">Skills &amp; Stack</h2>
+            <p className="section-sub">Technologies and patterns I use across my projects.</p>
           </div>
         </div>
         <div className="skills-grid">
@@ -99,12 +97,13 @@ export default function PortfolioHomePage() {
         </div>
       </section>
 
-      {/* 3. Deployed Projects */}
       <section id="projects" aria-labelledby="projects-heading">
         <div className="section-head">
           <div>
-            <h2 id="projects-heading" className="section-title">Live Projects</h2>
-            <p className="section-sub">Built with Next.js and deployed on Vercel — click to try them live.</p>
+            <h2 id="projects-heading" className="section-title">Selected Projects</h2>
+            <p className="section-sub">
+              Next.js applications deployed on Vercel. Open the live site or inspect the source repository.
+            </p>
           </div>
         </div>
 
@@ -163,12 +162,11 @@ export default function PortfolioHomePage() {
         </div>
       </section>
 
-      {/* 4. Learning Journey */}
       <section id="journey" aria-labelledby="journey-heading">
         <div className="section-head">
           <div>
-            <h2 id="journey-heading" className="section-title">My Learning Journey</h2>
-            <p className="section-sub">How I taught myself frontend development, step by step.</p>
+            <h2 id="journey-heading" className="section-title">How I Learned</h2>
+            <p className="section-sub">My progression from core web fundamentals to full Next.js applications.</p>
           </div>
         </div>
         <ol className="journey-timeline">
@@ -182,18 +180,17 @@ export default function PortfolioHomePage() {
         </ol>
       </section>
 
-      {/* 5. What I Bring to a Team */}
       <section aria-labelledby="values-heading">
         <div className="section-head">
           <div>
-            <h2 id="values-heading" className="section-title">What I Bring to a Team</h2>
-            <p className="section-sub">Why I’m ready for my first frontend developer role.</p>
+            <h2 id="values-heading" className="section-title">How I Work</h2>
+            <p className="section-sub">What you can expect when working with me on a frontend team.</p>
           </div>
         </div>
         <div className="values-grid">
           {TEAM_VALUES.map((value) => (
             <article className="card-panel scroll-reveal" key={value.title}>
-              <div className="value-icon" aria-hidden="true">{value.icon}</div>
+              <div className="value-icon" aria-hidden="true">{value.step}</div>
               <h3 style={{ margin: '0 0 0.4rem', fontSize: '1.02rem' }}>{value.title}</h3>
               <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-secondary)' }}>{value.text}</p>
             </article>
@@ -201,17 +198,16 @@ export default function PortfolioHomePage() {
         </div>
       </section>
 
-      {/* 6. Contact */}
       <section id="contact" aria-labelledby="contact-heading">
         <div className="section-head">
           <div>
-            <h2 id="contact-heading" className="section-title">Get In Touch</h2>
+            <h2 id="contact-heading" className="section-title">Contact</h2>
             <p className="section-sub">
-              Hiring for a junior frontend role? I’d love to hear from you.
+              Interested in working together? Send a message below or email {DEVELOPER_PROFILE.email}.
             </p>
           </div>
         </div>
-        <ContactForm />
+        <ContactForm email={DEVELOPER_PROFILE.email} />
       </section>
     </>
   );

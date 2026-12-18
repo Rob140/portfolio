@@ -1,31 +1,28 @@
-// ✏️ Edit everything in this file to personalise your portfolio.
-// No external APIs are used, so the site can never break because an API is down.
-
 export const DEVELOPER_PROFILE = {
   name: 'Haileab Habte',
-  role: 'Junior Frontend & Next.js Developer',
+  role: 'Frontend Developer · React & Next.js',
   location: 'Open to Remote & On-Site Roles',
   email: 'fiseha.haileab@gmail.com',
   githubUrl: 'https://github.com/Rob140',
-  // ✏️ Your Vercel profile URL:
   vercelUrl: 'https://vercel.com/haileab27',
   headline:
-    'I build fast, accessible, responsive web apps with HTML, CSS, JavaScript, React, and Next.js.',
-  bio: 'Self-taught frontend developer. I learn by shipping real projects: a live crypto dashboard with WebSockets and a full e-commerce storefront, both built with Next.js and deployed on Vercel.',
+    'Frontend developer building fast, responsive web applications with React and Next.js.',
+  bio: 'I taught myself frontend development by building complete applications from scratch, debugging real edge cases, and shipping them to production. My recent work includes a real-time crypto market tracker and a multi-department online store.',
   quickFacts: [
-    { label: 'Deployed apps', value: '2' },
-    { label: 'Main stack', value: 'Next.js' },
-    { label: 'Hosting', value: 'Vercel' },
-    { label: 'Version control', value: 'Git' },
+    { label: 'Live apps', value: '2' },
+    { label: 'Core stack', value: 'Next.js' },
+    { label: 'Deployment', value: 'Vercel' },
+    { label: 'Workflow', value: 'Git' },
   ],
   skills: [
     {
       group: 'Core Web',
       items: [
-        'Semantic HTML5',
-        'Modern CSS (Grid, Flexbox)',
+        'Semantic HTML5 & Accessible Markup',
+        'Modern CSS (Grid, Flexbox, Light/Dark Themes)',
         'JavaScript (ES2023+, Async/Await, Array Methods)',
-        'Responsive Mobile-First Design',
+        'Responsive Mobile-First Layouts',
+        'Keyboard Navigation & ARIA Patterns',
       ],
     },
     {
@@ -49,99 +46,96 @@ export const DEVELOPER_PROFILE = {
         'Real-Time WebSockets (Live Price Streams)',
         'Client State Persistence (localStorage)',
         'Git & GitHub Workflows',
-        'Vercel Deployment',
+        'Vercel Production Deployment',
       ],
     },
   ],
 };
 
-// 🚀 Your two deployed projects.
-// ✏️ Paste the real URL from your Vercel dashboard (Project → Domains), e.g. 'https://nextshop-rob140.vercel.app'.
-// While liveUrl is empty, the card shows "Live demo coming soon" instead of a broken link.
 export const PORTFOLIO_PROJECTS = [
   {
     slug: 'crypto-pulse',
-    title: 'CryptoPulse — Live Crypto Dashboard',
-    tagline: 'Real-time crypto market dashboard with live WebSocket prices, coin detail pages, and a portfolio P&L tracker.',
-    category: 'Real-Time Dashboard',
+    title: 'CryptoPulse',
+    tagline:
+      'Cryptocurrency market dashboard tracking live spot prices, 24h market breadth, multi-timeframe charts, and personal portfolio returns.',
+    category: 'Market & Portfolio App',
     year: '2026',
     accent: '#7c3aed',
     liveUrl: 'https://cryptodashboard-app.vercel.app/',
     repoUrl: 'https://github.com/Rob140/cryptodashboard',
-    stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'WebSockets', 'REST API', 'use cache'],
+    stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'WebSockets', 'REST API', 'SVG Charts'],
     highlights: [
-      'Live price updates streamed from Binance WebSockets without reloading the page.',
-      'Server-side data fetching with caching, revalidation and a fallback if the API is down.',
-      'Portfolio page that calculates profit & loss from the user’s holdings.',
+      'Streams real-time price updates over Binance WebSockets with a pause/resume toggle and multi-currency display (USD, EUR, GBP).',
+      'Server-cached market data with automatic API failover so pages stay available even during upstream rate limits.',
+      'Interactive 7D/14D/30D SVG price chart, instant coin converter, watchlist, and portfolio tracker with allocation weights.',
     ],
   },
   {
     slug: 'nextshop',
-    title: 'NextShop — E-Commerce Storefront',
-    tagline: 'Online store powered by the DummyJSON API with search, filters, sorting, pagination and a working cart.',
-    category: 'E-Commerce',
+    title: 'Haileab Shop',
+    tagline:
+      'Multi-department e-commerce storefront with URL-driven search and filters, server-cached product pages, and a persistent shopping cart.',
+    category: 'E-Commerce Storefront',
     year: '2026',
     accent: '#2563eb',
     liveUrl: 'https://haileab-shop.vercel.app/',
     repoUrl: 'https://github.com/Rob140/nextshop',
-    stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'DummyJSON API', 'useReducer', 'useContext'],
+    stack: ['Next.js 16', 'React 19', 'Tailwind CSS', 'REST API', 'useReducer', 'useContext'],
     highlights: [
-      'Search, filter, sort and pagination stored in the URL so every result page is shareable.',
-      'Dynamic and catch-all routes for categories and product details, with loading and not-found pages.',
-      'Shopping cart built with useReducer and shared across the app with useContext.',
+      'Keeps search keywords, star-rating filters, sorting, and pagination in URL query parameters so every filtered view is bookmarkable.',
+      'Handles department and subcategory hierarchies through an optional catch-all route with loading skeletons and custom 404 pages.',
+      'Global cart built with useReducer and useContext, persisted to localStorage with stock caps and automatic shipping/tax totals.',
     ],
   },
 ];
 
-// 📚 Your self-taught learning journey (newest last).
 export const LEARNING_JOURNEY = [
   {
-    period: 'Step 1',
-    title: 'HTML & CSS Foundations',
-    text: 'Learned semantic HTML, Flexbox, Grid and responsive layouts by rebuilding real websites.',
+    period: 'Foundations',
+    title: 'HTML & Responsive CSS',
+    text: 'Started with semantic HTML, Flexbox, CSS Grid, and mobile-first layouts by rebuilding multi-page interfaces from scratch.',
   },
   {
-    period: 'Step 2',
-    title: 'JavaScript',
-    text: 'DOM manipulation, events, arrays & objects, async/await and fetching data from REST APIs.',
+    period: 'Core Language',
+    title: 'JavaScript & REST APIs',
+    text: 'Focused on DOM events, array transformations, async/await, error handling, and working with real JSON APIs in smaller apps like a weather tracker and quiz app.',
   },
   {
-    period: 'Step 3',
-    title: 'React',
-    text: 'Components, props, state, hooks, and managing shared state with useReducer and useContext.',
+    period: 'Component UI',
+    title: 'React & State Architecture',
+    text: 'Moved into reusable components, hooks, controlled forms, and predictable shared state using useReducer, useContext, and localStorage.',
   },
   {
-    period: 'Step 4',
-    title: 'Next.js & Tailwind CSS',
-    text: 'App Router, dynamic routing, Server Components, Server Actions, caching and SEO metadata.',
+    period: 'Full Framework',
+    title: 'Next.js App Router & Tailwind CSS',
+    text: 'Learned Server vs. Client Components, dynamic and catch-all routing, URL searchParams filtering, server caching, and built-in image/SEO optimization.',
   },
   {
-    period: 'Step 5',
-    title: 'Shipping Real Projects',
-    text: 'Built and deployed CryptoPulse and NextShop on Vercel using Git & GitHub workflows.',
+    period: 'Recent Work',
+    title: 'Shipping Production Apps',
+    text: 'Built, debugged, and deployed Haileab Shop and CryptoPulse on Vercel with Git and GitHub version control.',
   },
 ];
 
-// 🤝 What you bring to a team.
 export const TEAM_VALUES = [
   {
-    icon: '⚡',
-    title: 'I Ship Working Products',
-    text: 'I don’t stop at tutorials — I build, debug and deploy complete apps that people can actually use.',
+    step: '01',
+    title: 'End-to-End Execution',
+    text: 'I take features from layout and API wiring through error states, loading skeletons, and production deployment.',
   },
   {
-    icon: '📱',
-    title: 'Responsive by Default',
-    text: 'Every layout I build works on phones, tablets and desktops, and is usable with a keyboard.',
+    step: '02',
+    title: 'Responsive & Accessible UI',
+    text: 'I test every screen across mobile and desktop viewports, semantic HTML landmarks, and keyboard navigation.',
   },
   {
-    icon: '🧠',
-    title: 'Fast, Independent Learner',
-    text: 'Being self-taught means I know how to read docs, research problems and solve them on my own.',
+    step: '03',
+    title: 'Self-Directed Debugging',
+    text: 'Learning on my own taught me how to read official documentation, trace bugs systematically, and unblock myself.',
   },
   {
-    icon: '🤝',
-    title: 'Team-Ready Workflow',
-    text: 'Comfortable with Git branches, commits, pull requests and taking feedback in code reviews.',
+    step: '04',
+    title: 'Clean Git Habits',
+    text: 'I keep components focused, use clear commit messages, and look forward to learning fast through team code reviews.',
   },
 ];
